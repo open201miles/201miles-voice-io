@@ -424,19 +424,19 @@ Teil der [ellmos-ai](https://github.com/ellmos-ai) Multi-Agenten-Infrastruktur u
 | Werkzeug | Organisation | Beschreibung |
 |---|---|---|
 | [ellmos-core](https://github.com/ellmos-ai/ellmos-core) | ellmos-ai | Modulare KI-Laufzeit, Task-Dispatching & Agenten-Status-Substrat |
-| [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) | ellmos-ai | Lokale Cron-, Intervall- & Ausführungs-Engine für geplante Aufgaben |
-| [clutch](https://github.com/ellmos-ai/clutch) | ellmos-ai | Adaptiver Multi-Modell LLM-Router & Agenten-Ausführungsgetriebe |
-| [coma](https://github.com/ellmos-ai/coma) | ellmos-ai | Single-Binary Multi-Agenten-Orchestrierer & Koordinationskern |
-| [gardener](https://github.com/ellmos-ai/gardener) | ellmos-ai | Lokale autonome Sitzungs- und Kontext-Speicher-Engine |
-| [prompt-evidence-collector](https://github.com/ellmos-ai/prompt-evidence-collector) | ellmos-ai | Revisionssichere LLM-Interaktionserfassung & kryptografischer Evidenzspeicher |
-| [lock-master](https://github.com/ellmos-ai/lock-master) | ellmos-ai | Multi-Agenten Dateisperr- und Nebenläufigkeitskontroll-Protokoll |
-| [ticket-master](https://github.com/ellmos-ai/ticket-master) | ellmos-ai | Autonome Ticket-Routing- & Task-Dispatching-Triage-Konsole |
-| [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | ellmos-ai | MCP-Laufzeitüberwachung, Skill-Routing & Tool-Bundle-Erkennung |
-| [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | ellmos-ai | MCP-Dateiverwaltungs-, Safe-Delete- & Archivierungs-Server |
-| [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | ellmos-ai | MCP-Code-Analyse, AST-Transformationen & Formatierungs-Server |
-| [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | ellmos-ai | MCP-Zwischenablage & Scratchpad-Manager mit Dry-Run-Sicherheit |
-| [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp) | ellmos-ai | MCP-n8n-Workflow-Management, Ausführungsüberwachung & Node-Inspektion |
-| [skills](https://github.com/ellmos-ai/skills) | ellmos-ai | Kanonische Multi-Agenten Fähigkeitsbibliothek & Agenten-Katalog |
+| [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) | ellmos-ai | Lokale Cron-, Intervall- & Ausführungs-Engine für geplante Aufgaben |
+| [clutch](https://github.com/open201miles/clutch) | ellmos-ai | Adaptiver Multi-Modell LLM-Router & Agenten-Ausführungsgetriebe |
+| [coma](https://github.com/open201miles/coma) | ellmos-ai | Single-Binary Multi-Agenten-Orchestrierer & Koordinationskern |
+| [gardener](https://github.com/open201miles/gardener) | ellmos-ai | Lokale autonome Sitzungs- und Kontext-Speicher-Engine |
+| [prompt-evidence-collector](https://github.com/open201miles/prompt-evidence-collector) | ellmos-ai | Revisionssichere LLM-Interaktionserfassung & kryptografischer Evidenzspeicher |
+| [lock-master](https://github.com/open201miles/lock-master) | ellmos-ai | Multi-Agenten Dateisperr- und Nebenläufigkeitskontroll-Protokoll |
+| [ticket-master](https://github.com/open201miles/ticket-master) | ellmos-ai | Autonome Ticket-Routing- & Task-Dispatching-Triage-Konsole |
+| [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | ellmos-ai | MCP-Laufzeitüberwachung, Skill-Routing & Tool-Bundle-Erkennung |
+| [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | ellmos-ai | MCP-Dateiverwaltungs-, Safe-Delete- & Archivierungs-Server |
+| [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | ellmos-ai | MCP-Code-Analyse, AST-Transformationen & Formatierungs-Server |
+| [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp) | ellmos-ai | MCP-Zwischenablage & Scratchpad-Manager mit Dry-Run-Sicherheit |
+| [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp) | ellmos-ai | MCP-n8n-Workflow-Management, Ausführungsüberwachung & Node-Inspektion |
+| [skills](https://github.com/open201miles/skills) | ellmos-ai | Kanonische Multi-Agenten Fähigkeitsbibliothek & Agenten-Katalog |
 | [usb-podcast-studio](https://github.com/entertain-and-more/usb-podcast-studio) | entertain-and-more | Desktop-Audio-Workstation, Soundboard & Recording-Suite (Klangpult) |
 | [companion-for-agy](https://github.com/ellmos-ai/companion-for-agy) | ellmos-ai | Terminal-Begleiter & PTY-Wrapper für Google Antigravity |
 | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | dev-bricks | Sicherer Starter und Berechtigungsisolator für Codex-CLI-Sitzungen |
@@ -446,7 +446,7 @@ Teil der [ellmos-ai](https://github.com/ellmos-ai) Multi-Agenten-Infrastruktur u
 | [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed) | dev-bricks | Mehrsprachiges JSON-Wissensgerüst mit 630 Stubs über 12 Domänen |
 | [automation-master](https://github.com/ellmos-ai/automation-master) | ellmos-ai | Multi-Host-Automatisierungs-, Task-Registry & Health-Supervisor |
 | [WinStorePackager](https://github.com/file-bricks/WinStorePackager) | file-bricks | Windows Store Paketierungs-, MSIX-Build- & Release-Automationswerkzeug |
-| [policy-registry](https://github.com/ellmos-ai/policy-registry) | ellmos-ai | Autonomer Governance-, Audit- und Compliance-Richtlinienspeicher |
+| [policy-registry](https://github.com/open201miles/policy-registry) | ellmos-ai | Autonomer Governance-, Audit- und Compliance-Richtlinienspeicher |
 | [open-bricks](https://github.com/open-bricks) | open-bricks | Dachkatalog für Open-Source-Bausteine, Werkzeuge und Bibliotheken |
 
 ---
