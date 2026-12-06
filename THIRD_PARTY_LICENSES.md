@@ -1,6 +1,6 @@
 # Third-Party Licenses & Transparency Notice
 
-> **Project:** `ellmos-ai/ellmos-voice-io`<br>
+> **Project:** `open201miles/201miles-voice-io`<br>
 > **Audited:** 2026-10-30 (Level 1 SBOM plain-text companion: [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt))<br>
 > **Repository License:** [MIT License](LICENSE) | [Attribution Notice](NOTICE) | [Contributing Guidelines](CONTRIBUTING.md)<br>
 > **Statutory Notice:** § 521 BGB Gefälligkeitsrecht (Liability limited to intent and gross negligence)<br>
