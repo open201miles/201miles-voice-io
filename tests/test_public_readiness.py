@@ -1,3 +1,4 @@
+import json
 import re
 from pathlib import Path
 
@@ -94,3 +95,8 @@ def test_release_gate_records_unpublished_registry_state():
     # package itself remains unpublished to PyPI. See RELEASE_GATE.md.
     assert "public" in gate.lower()
     assert "PUBLISHED" in gate
+
+
+def test_public_module_manifest_visibility():
+    manifest = json.loads((ROOT / "ellmos-module.v2.json").read_text(encoding="utf-8"))
+    assert manifest["visibility"] == "public"

@@ -6,7 +6,7 @@
   "category": "runtime",
   "version": "0.2.1",
   "status": "development",
-  "visibility": "private",
+  "visibility": "public",
   "package": null,
   "description": "LLM-neutral local speech input, speech output, and wake-word primitives.",
   "provides": ["voice.stt.file", "voice.tts.file", "voice.tts.speak", "voice.wakeword.local"],
