@@ -704,7 +704,7 @@ def test_pep621_notice_url():
         data = tomllib.load(f)
     urls = data.get("project", {}).get("urls", {})
     assert "Notice" in urls
-    assert urls["Notice"] == "https://github.com/ellmos-ai/ellmos-voice-io/blob/main/NOTICE"
+    assert urls["Notice"] == "https://github.com/open201miles/201miles-voice-io/blob/main/NOTICE"
 
 
 def test_changelog_unreleased_pfad_a_entry():
