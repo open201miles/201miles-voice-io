@@ -46,7 +46,7 @@
 | 13 | [13. Ecosystem & Sibling Multi-Agent Tools](#ecosystem--sibling-tools) | [`#sec-13`](#sec-13) | Cross-linking matrix across ellmos-ai infrastructure and open-bricks umbrella |
 | 14 | [14. Development Status, Roadmap & Release Gates](#development-status--roadmap) | [`#sec-14`](#sec-14) | Milestones, test coverage, and release governance boundary |
 | 15 | [15. Provenance, History & AI-Act Boundary](#provenance--history-boundary) | [`#sec-15`](#sec-15) | Provenance, user-neutral independence, and responsible AI-Act notes |
-| 16 | [16. Security Policy, Contacts & Vulnerability SLA](#security-policy) | [`#sec-16`](#sec-16) | 48h Response SLA, 5-day triage, and multi-inbox contact chain |
+| 16 | [16. Security Policy, Contacts & Vulnerability SLA](#security-policy) | [`#sec-16`](#sec-16) | 48h response target, 5-day triage target, and detail-free contact fallback |
 | 17 | [17. Testing, Verification & Quality Gates](#testing-verification--quality-gates) | [`#sec-17`](#sec-17) | Pytest, contract tests, bytecode compilation, and ruff verification |
 | 18 | [18. Statutory Notice, Liability Limitation & License (§ 521 BGB)](#license) | [`#sec-18`](#sec-18) | § 521 BGB liability waiver, MIT copyright attribution, and German edition |
 
@@ -225,7 +225,7 @@ The architecture strictly adheres to 10 foundational invariants:
 | 7 | **INV-CLI-07: Read-Only Inspection CLI** | `ellmos-voice-io status` outputs structured availability JSON without opening hardware or downloading files. | Pure environment introspection with `importlib.util.find_spec` and zero hardware side effects. |
 | 8 | **INV-PORT-08: Cross-Platform Operating Parity** | Consistent runtime behavior across Windows, Linux, and macOS environments. | Multi-OS GitHub Actions CI matrix with Python 3.10, 3.11, 3.12, and 3.13 validation. |
 | 9 | **INV-SYNC-09: Cloud-Sync & Multi-Agent Defense** | Hardened against file locks and synchronization conflicts across distributed hosts. | `.gitignore` filters `LOCK.*`, `*.lock`, `*.sync-conflict-*`, `*.conflict`, and temporary files. |
-| 10 | **INV-SLA-10: 48h Security SLA & Coordinated Disclosure** | Rapid vulnerability response with guaranteed acknowledgment and triage SLA. | Documented in `SECURITY.md` with 48h response, 5-day triage, and multi-inbox contact chain. |
+| 10 | **INV-SLA-10: 48h Security SLA & Coordinated Disclosure** | Rapid vulnerability response with best-effort acknowledgment and triage targets. | Documented in `SECURITY.md` with 48h response and 5-day triage targets and a detail-free contact fallback. |
 
 ---
 
@@ -474,9 +474,9 @@ documented in [`docs/ai-act-note.md`](docs/ai-act-note.md).
 ## <a id="sec-16"></a><a id="security-policy"></a><a id="15-security--vulnerability-reporting"></a>16. Security Policy, Contacts & Vulnerability SLA
 
 Security and privacy invariants are strictly maintained:
-- **48-Hour Response SLA:** Initial acknowledgment of reported vulnerabilities within 48 hours.
-- **5 Business Days Triage:** Assessment and reproduction timeframe.
-- **Coordinated Disclosure:** Security advisories via GitHub Security Advisories or direct notification to `security@open-bricks.org` and `security@ellmos.ai`.
+- **48-Hour Response target:** Initial acknowledgment of reported vulnerabilities within 48 hours (best effort, not a contractual guarantee).
+- **5 Business Days Triage target:** Assessment and reproduction timeframe (best effort).
+- **Coordinated Disclosure:** Security advisories via GitHub Security Advisories; while private reporting is not enabled, use the detail-free contact request described in [`SECURITY.md`](SECURITY.md). There is no monitored security mailbox.
 - For full disclosure guidelines and supported versions, see [`SECURITY.md`](SECURITY.md).
 
 ---

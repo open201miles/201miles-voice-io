@@ -193,9 +193,23 @@ def test_security_sla_and_contacts():
     security_file = root / "SECURITY.md"
     content = security_file.read_text(encoding="utf-8")
 
-    assert "48" in content, "Missing 48-hour response commitment in SECURITY.md"
-    assert "security@open-bricks.org" in content
-    assert "security@ellmos.ai" in content
+    assert "48" in content, "Missing 48-hour response target in SECURITY.md"
+    assert "best-effort" in content and "Best-Effort" in content
+
+
+def test_security_contact_fallback_without_dead_mailboxes():
+    """PVR is disabled for this repository: a detail-free issue fallback must exist (EN + DE)."""
+    root = Path(__file__).resolve().parent.parent
+    dead = ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com")
+    for rel in ("SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "README.md", "README_de.md"):
+        text = (root / rel).read_text(encoding="utf-8")
+        for domain in dead:
+            assert domain not in text, f"Undeliverable {domain} contact in {rel}"
+    security = (root / "SECURITY.md").read_text(encoding="utf-8")
+    conduct = (root / "CODE_OF_CONDUCT.md").read_text(encoding="utf-8")
+    assert security.count("issues/new?title=Security%20contact%20request") == 2
+    assert conduct.count("issues/new?title=Conduct%20contact%20request") == 2
+    assert "security/advisories/new" not in conduct
 
 
 def test_project_urls_pep621():

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Security contact fallback (2026-12-14): private vulnerability reporting is not enabled for this repository, and the retired security and maintainer mailboxes no longer deliver. `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `README.md` and `README_de.md` drop those addresses; `SECURITY.md` (EN/DE) adds a detail-free "Security contact request" issue as fallback and the code of conduct a "Conduct contact request" issue. Response times are best-effort targets, not a contractual SLA. Contract test `test_security_contact_fallback_without_dead_mailboxes`; older changelog entries stay historical.
+
 - Discoverability, GitHub Metadata & 20-Topic Saturation (Pfad B - 2026-10-30):
   - Saturated GitHub repository topics to 20 keywords aligning with `pyproject.toml` and search intent: `audio`, `local-first`, `privacy`, `python`, `speech-to-text`, `text-to-speech`, `wake-word`, `ai-agents`, `audio-pipeline`, `offline`, `open-bricks`, `openwakeword`, `piper-tts`, `pyttsx3`, `stt`, `tts`, `voice-io`, `vosk`, `whisper`, `zero-egress`.
   - Configured canonical repository Homepage URL on GitHub (`https://github.com/ellmos-ai/ellmos-voice-io#readme`).

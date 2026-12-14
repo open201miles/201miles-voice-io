@@ -40,8 +40,10 @@
 If you discover a security vulnerability or privacy boundary leak in `ellmos-voice-io`:
 
 1. **Do not open a public issue.**
-2. Report the vulnerability privately via [GitHub Security Advisories](https://github.com/open201miles/201miles-voice-io/security/advisories/new) or by emailing `security@open-bricks.org` (cc: `security@ellmos.ai`, `support@lukasgeiger.com`, `lukas@open-bricks.org`).
-3. **Response SLA**: Initial confirmation within **48 hours**, an initial triage assessment within **5 business days**, and continuous status updates until resolution.
+2. Report the vulnerability privately via [GitHub Security Advisories](https://github.com/open201miles/201miles-voice-io/security/advisories/new).
+   **Fallback if the link above shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/201miles-voice-io/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+   There is currently no monitored security mailbox; please do not report by e-mail.
+3. **Response targets**: We aim to confirm receipt within **48 hours**, to give an initial triage assessment within **5 business days**, and to keep you updated until resolution. These are best-effort maintainer targets, not a contractual guarantee.
 4. Please provide a clear description of the vulnerability, reproduction steps, affected environment, and impact assessment.
 5. Do not attach recordings, transcripts, credentials, model files, or other sensitive data unless a maintainer requests a safe transfer channel.
 
@@ -84,7 +86,9 @@ If you discover a security vulnerability or privacy boundary leak in `ellmos-voi
 Sollten Sie eine Sicherheitslücke oder eine Verletzung der Datenschutzgrenzen in `ellmos-voice-io` feststellen:
 
 1. **Bitte erstellen Sie kein öffentliches Issue.**
-2. Melden Sie die Schwachstelle vertraulich über [GitHub Security Advisories](https://github.com/open201miles/201miles-voice-io/security/advisories/new) oder per E-Mail an `security@open-bricks.org` (Kopie an: `security@ellmos.ai`, `support@lukasgeiger.com`, `lukas@open-bricks.org`).
-3. **Reaktions-SLA**: Erstbestätigung innerhalb von **48 Stunden**, eine erste Triage-Bewertung innerhalb von **5 Werktagen** und kontinuierliche Status-Updates bis zur Behebung.
+2. Melden Sie die Schwachstelle vertraulich über [GitHub Security Advisories](https://github.com/open201miles/201miles-voice-io/security/advisories/new).
+   **Ausweichweg, falls der Link oben kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/201miles-voice-io/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+   Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden.
+3. **Reaktionsziele**: Wir streben an, den Eingang innerhalb von **48 Stunden** zu bestätigen, innerhalb von **5 Werktagen** eine erste Triage-Bewertung zu geben und bis zur Behebung zu informieren. Dies sind Best-Effort-Ziele der Maintainer, keine vertragliche Zusage.
 4. Bitte fügen Sie eine Beschreibung, Reproduktionsschritte und eine Einschätzung der Auswirkungen bei.
 5. Fügen Sie keine Aufnahmen, Transkripte, Zugangsdaten, Modelldateien oder anderen sensiblen Daten bei, solange kein sicherer Übertragungsweg mit den Maintainern vereinbart wurde.
