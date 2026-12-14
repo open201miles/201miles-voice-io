@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-08-21
 
-**Target repository:** `ellmos-ai/ellmos-voice-io`
+**Target repository:** `open201miles/201miles-voice-io`
 
 **Scope:** private public-readiness preparation; no release authorization
 
