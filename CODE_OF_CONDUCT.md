@@ -26,9 +26,15 @@ Personen werden nicht akzeptiert.
 ## Enforcement / Durchsetzung
 
 Maintainers may edit or remove contributions that violate this code and may
-restrict participation when necessary. Use GitHub Security Advisories for
-reports containing security or personal information.
+restrict participation when necessary. To report a conduct concern, open a
+[detail-free contact request](https://github.com/open201miles/201miles-voice-io/issues/new?title=Conduct%20contact%20request)
+(issue without details); a maintainer will then arrange a private channel
+(best effort). Never post personal information in a public issue. Security
+vulnerabilities follow [SECURITY.md](SECURITY.md).
 
 Maintainer dürfen Beiträge bearbeiten oder entfernen, die gegen diesen Kodex
-verstoßen, und die Mitwirkung bei Bedarf einschränken. Nutze GitHub Security
-Advisories für Meldungen mit Sicherheits- oder Personendaten.
+verstoßen, und die Mitwirkung bei Bedarf einschränken. Für eine Meldung eine
+[detailfreie Kontaktanfrage](https://github.com/open201miles/201miles-voice-io/issues/new?title=Conduct%20contact%20request)
+(Issue ohne Details) eröffnen; ein Maintainer vereinbart dann einen
+vertraulichen Kanal (Best Effort). Niemals Personendaten in ein öffentliches
+Issue schreiben. Sicherheitslücken folgen [SECURITY.md](SECURITY.md).

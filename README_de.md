@@ -47,7 +47,7 @@
 | 13 | [13. Ökosystem & Geschwister-Werkzeuge](#oekosystem--geschwisterwerkzeuge) | [`#sec-13`](#sec-13) | Verlinkungsmatrix im ellmos-ai-Ökosystem und open-bricks-Dachverband |
 | 14 | [14. Entwicklungsstatus, Roadmap & Freigabe-Tore](#entwicklungsstatus--roadmap) | [`#sec-14`](#sec-14) | Meilensteine, Testabdeckung und Freigabe-Governance-Grenzen |
 | 15 | [15. Provenienz, Historien-Grenze & AI-Act-Hinweis](#provenienz--historien-grenze) | [`#sec-15`](#sec-15) | Provenienz, nutzerneutrale Unabhängigkeit und verantwortungsvolle AI-Act-Hinweise |
-| 16 | [16. Sicherheitsrichtlinie, Kontakte & Schwachstellen-SLA](#sicherheitsrichtlinie) | [`#sec-16`](#sec-16) | 48h Antwort-SLA, 5-Tage-Triage und Multi-Postfach-Kontaktkette |
+| 16 | [16. Sicherheitsrichtlinie, Kontakte & Schwachstellen-SLA](#sicherheitsrichtlinie) | [`#sec-16`](#sec-16) | 48h-Reaktionsziel, 5-Tage-Triage-Ziel und detailfreier Ausweichweg |
 | 17 | [17. Tests, Verifikation & Qualitätstore](#tests-ausfuehren) | [`#sec-17`](#sec-17) | Pytest, Vertragstests, Bytecode-Kompilierung und Ruff-Prüfung |
 | 18 | [18. Gesetzlicher Hinweis, Haftungsbeschränkung & Lizenz (§ 521 BGB)](#lizenz) | [`#sec-18`](#sec-18) | § 521 BGB Haftungsprivileg, MIT-Urheberrecht und englische Originaldokumentation |
 
@@ -226,7 +226,7 @@ Die Architektur befolgt strikt 10 fundamentale Invarianten:
 | 7 | **INV-CLI-07: Rein lesende Inspektions-CLI** | `ellmos-voice-io status` liefert strukturierte JSON-Verfügbarkeitsdaten ohne Hardwarezugriff. | Reine Umgebungsinspektion via `importlib.util.find_spec` ohne Hardware-Seiteneffekte. |
 | 8 | **INV-PORT-08: Plattformübergreifende Betriebsparität** | Einheitliches Laufzeitverhalten unter Windows, Linux und macOS. | Multi-OS GitHub Actions CI-Matrix mit Validierung unter Python 3.10, 3.11, 3.12 und 3.13. |
 | 9 | **INV-SYNC-09: Cloud-Sync & Multi-Agenten-Schutz** | Schutz vor Dateisperren und Synchronisationskonflikten über verteilte Hosts. | `.gitignore` filtert `LOCK.*`, `*.lock`, `*.sync-conflict-*`, `*.conflict` und temporäre Dateien. |
-| 10 | **INV-SLA-10: 48h Sicherheits-SLA & Koordinierte Offenlegung** | Schnelle Reaktion auf Schwachstellen mit garantierter Bestätigungs- und Triage-SLA. | Dokumentiert in `SECURITY.md` mit 48h Erstreaktion, 5-Tage-Triage und Multi-Inbox-Kontaktkette. |
+| 10 | **INV-SLA-10: 48h Sicherheits-SLA & Koordinierte Offenlegung** | Schnelle Reaktion auf Schwachstellen mit Best-Effort-Zielen für Bestätigung und Triage. | Dokumentiert in `SECURITY.md` mit 48h-Erstreaktions- und 5-Tage-Triage-Ziel sowie detailfreiem Ausweichweg. |
 
 ---
 
@@ -473,9 +473,9 @@ Einsatz sind in [`docs/ai-act-note.md`](docs/ai-act-note.md) dokumentiert.
 ## <a id="sec-16"></a><a id="sicherheitsrichtlinie"></a><a id="15-sicherheitsrichtlinie--meldewege"></a>16. Sicherheitsrichtlinie, Kontakte & Schwachstellen-SLA
 
 Sicherheits- und Datenschutz-Invarianten werden strikt eingehalten:
-- **48-Stunden-Reaktions-SLA:** Erste Rückmeldung zu gemeldeten Sicherheitslücken innerhalb von 48 Stunden.
-- **5 Werktage Triage:** Bewertung und Reproduktionszeitraum.
-- **Koordinierte Offenlegung:** Sicherheitsmeldungen über GitHub Security Advisories oder direkt an `security@open-bricks.org` und `security@ellmos.ai`.
+- **48-Stunden-Reaktionsziel:** Erste Rückmeldung zu gemeldeten Sicherheitslücken innerhalb von 48 Stunden (Best Effort, keine vertragliche Zusage).
+- **5-Werktage-Triage-Ziel:** Bewertung und Reproduktionszeitraum (Best Effort).
+- **Koordinierte Offenlegung:** Sicherheitsmeldungen über GitHub Security Advisories; solange private Meldungen nicht aktiviert sind, gilt die detailfreie Kontaktanfrage aus [`SECURITY.md`](SECURITY.md). Es gibt kein überwachtes Sicherheitspostfach.
 - Vollständige Offenlegungsrichtlinien und unterstützte Versionen finden Sie in [`SECURITY.md`](SECURITY.md).
 
 ---
