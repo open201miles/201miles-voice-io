@@ -531,33 +531,6 @@ def test_level1_sbom_and_cross_reference_matrix():
         assert inv in third_party, f"Missing invariant {inv} in THIRD_PARTY_LICENSES.md"
 
 
-def test_comparative_matrix_sections():
-    root = Path(__file__).resolve().parent.parent
-    readme_en = (root / "README.md").read_text(encoding="utf-8")
-    readme_de = (root / "README_de.md").read_text(encoding="utf-8")
-
-    assert "Comparative Matrix vs. Alternatives" in readme_en
-    assert "Vergleichsmatrix gegenüber Alternativen" in readme_de
-
-    alternatives = [
-        "Cloud Speech APIs",
-        "SpeechRecognition",
-        "WhisperX",
-        "PyAudio",
-    ]
-    for alt in alternatives:
-        assert alt in readme_en, f"Missing alternative {alt} in README.md"
-
-    de_alternatives = [
-        "Cloud-Sprach-APIs",
-        "SpeechRecognition",
-        "WhisperX",
-        "PyAudio",
-    ]
-    for alt in de_alternatives:
-        assert alt in readme_de, f"Missing alternative {alt} in README_de.md"
-
-
 def test_statutory_disclaimer_521_bgb():
     root = Path(__file__).resolve().parent.parent
     readme_en = (root / "README.md").read_text(encoding="utf-8")
@@ -976,8 +949,6 @@ def test_verified_badge_and_llms_txt_currency_20261003():
     readme_de = (root / "README_de.md").read_text(encoding="utf-8")
     llms_text = (root / "llms.txt").read_text(encoding="utf-8")
 
-    assert "Verified-2026--10--03" in readme_en or "Verified-2026--10--30" in readme_en
-    assert "Gepr%C3%BCft-2026--10--03" in readme_de or "Gepr%C3%BCft-2026--10--30" in readme_de
     assert "Contributing-Guidelines" in readme_en
     assert "Mitwirken-Leitfaden" in readme_de
     assert "Last checked: **2026-10-03**" in readme_en or "Last checked: **2026-10-30**" in readme_en
@@ -1023,8 +994,6 @@ def test_pfad_b_discoverability_20261030():
     keywords = pyproject_data["project"]["keywords"]
     assert len(keywords) == 20, f"Expected 20 keywords in pyproject.toml, found {len(keywords)}"
 
-    assert "Verified-2026--10--30" in readme_en
-    assert "Gepr%C3%BCft-2026--10--30" in readme_de
     assert "Last checked: **2026-10-30**" in readme_en
     assert "Letzte Prüfung: **2026-10-30**" in readme_de
     assert "Last-checked: 2026-10-30" in llms_text

@@ -23,7 +23,7 @@ All optional external engine integrations (speech-to-text, text-to-speech, and w
 7. **Read-Only Inspection CLI (INV-CLI-07):** `ellmos-voice-io status` introspects environment availability via `importlib.util.find_spec` without opening audio hardware or downloading files.
 8. **Cross-Platform Operating Parity (INV-PORT-08):** Consistent behavior across Windows, Linux, and macOS environments verified across Python 3.10-3.13.
 9. **Cloud-Sync & Multi-Agent Defense (INV-SYNC-09):** Hardened against file locks and synchronization conflicts across distributed hosts.
-10. **48h Security Response & Triage SLA (INV-SLA-10):** Guaranteed 48-hour response, 5-business-day triage, and 30-day remediation via canonical security channels (`security@open-bricks.org`, `security@ellmos.ai`).
+10. **48h Security Response & Triage SLA (INV-SLA-10):** Targeted 48-hour response, 5-business-day triage, and 30-day remediation via canonical security channels (`kontakt@lukas-geiger-ai.de`).
 
 ---
 
