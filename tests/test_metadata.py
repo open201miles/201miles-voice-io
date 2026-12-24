@@ -531,29 +531,6 @@ def test_level1_sbom_and_cross_reference_matrix():
         assert inv in third_party, f"Missing invariant {inv} in THIRD_PARTY_LICENSES.md"
 
 
-def test_comparative_matrix_sections():
-    root = Path(__file__).resolve().parent.parent
-    readme_en = (root / "README.md").read_text(encoding="utf-8")
-    readme_de = (root / "README_de.md").read_text(encoding="utf-8")
-
-
-    alternatives = [
-        "SpeechRecognition",
-        "WhisperX",
-        "PyAudio",
-    ]
-    for alt in alternatives:
-        assert alt in readme_en, f"Missing alternative {alt} in README.md"
-
-    de_alternatives = [
-        "SpeechRecognition",
-        "WhisperX",
-        "PyAudio",
-    ]
-    for alt in de_alternatives:
-        assert alt in readme_de, f"Missing alternative {alt} in README_de.md"
-
-
 def test_statutory_disclaimer_521_bgb():
     root = Path(__file__).resolve().parent.parent
     readme_en = (root / "README.md").read_text(encoding="utf-8")

@@ -31,7 +31,7 @@
 | 02 | [2. Visuelle Architektur-Topologie & Entkoppelte Schichten](#visuelle-architektur-topologie) | [`#sec-02`](#sec-02) | Mermaid-Diagramm & ASCII-Vier-Sichten-Architekturprojektion |
 | 03 | [3. Audio-Lebenszyklus & Ereignisfluss](#audio-lebenszyklus--ereignisfluss) | [`#sec-03`](#sec-03) | Synchrones Chunk-Lesen, Lazy-Engines & aufrufergesteuerte Stop-Events |
 | 04 | [4. Sicherheitsmodell & Governance-Invarianten](#sicherheitsmodell--governance-invarianten) | [`#sec-04`](#sec-04) | Zehn verbindliche Governance- & Laufzeit-Invarianten (INV-LOCAL-01..INV-SLA-10) |
-| 05 | [5. Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen) | [`#sec-05`](#sec-05) | 10-Dimensionen-Benchmark gegenüber Cloud-APIs, SpeechRecognition, WhisperX & PyAudio |
+| 05 | [5. Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen) | [`#sec-05`](#sec-05) | 10 Dimensionen |
 | 06 | [6. Zielgruppen & Suchbegriffe](#marketing--zielgruppen) | [`#sec-06`](#sec-06) | Vier Entwickler-Personas ([PERSONA-01]..[PERSONA-04]) & zweisprachige Suchbegriffe |
 | 07 | [7. Umfang & Unterstützte Audio-Engines](#umfang--unterstuetzte-engines) | [`#sec-07`](#sec-07) | Offline-STT (Vosk, Whisper), lokales TTS (pyttsx3, Piper) und Wake-Word |
 | 08 | [8. Installation & Umgebungseinrichtung](#installation--umgebungseinrichtung) | [`#sec-08`](#sec-08) | Abhängigkeitsfreie Basisinstallation und isolierte optionale Extras |
@@ -59,7 +59,7 @@
 | Komponentenarchitektur einsehen | [2. Visuelle Architektur-Topologie & Entkoppelte Schichten](#visuelle-architektur-topologie) |
 | Audio- und Wake-Word-Ausführung verfolgen | [3. Audio-Lebenszyklus & Ereignisfluss](#audio-lebenszyklus--ereignisfluss) |
 | Sicherheitsinvarianten & SLA prüfen | [4. Sicherheitsmodell & Governance-Invarianten](#sicherheitsmodell--governance-invarianten) |
-| | [5. Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen) |
+| Eigenschaften ansehen | [5. Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen) |
 | Zielgruppen & Suchbegriffe einsehen | [6. Zielgruppen & Suchbegriffe](#marketing--zielgruppen) |
 | Paket & optionale Extras installieren | [8. Installation & Umgebungseinrichtung](#installation--umgebungseinrichtung) |
 | Engine-Verfügbarkeit per CLI abfragen | [9. Rein lesende CLI-Bedienung](#rein-lesende-cli-bedienung) |

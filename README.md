@@ -32,7 +32,7 @@
 | 02 | [2. Visual Architecture Topology & Decoupled Layers](#visual-architecture-topology) | [`#sec-02`](#sec-02) | Mermaid diagram & ASCII four-view architectural projection |
 | 03 | [3. Audio Lifecycle & Event Flow](#audio-lifecycle--event-flow) | [`#sec-03`](#sec-03) | Synchronous chunk read, lazy engines & caller stop-event loop |
 | 04 | [4. Safety Model & Governance Invariants Matrix](#safety-model--governance-invariants) | [`#sec-04`](#sec-04) | Ten foundational governance & runtime invariants (INV-LOCAL-01..INV-SLA-10) |
-| 05 | [5. At a glance](#comparative-matrix-vs-alternatives) | [`#sec-05`](#sec-05) | 10-dimension benchmark against cloud APIs, SpeechRecognition, WhisperX & PyAudio |
+| 05 | [5. At a glance](#comparative-matrix-vs-alternatives) | [`#sec-05`](#sec-05) | 10 dimensions |
 | 06 | [6. Target Personas & High-Intent SEO Queries](#marketing--target-personas) | [`#sec-06`](#sec-06) | Four developer personas ([PERSONA-01]..[PERSONA-04]) & bilingual discovery queries |
 | 07 | [7. Scope & Supported Audio Engines](#scope--supported-engines) | [`#sec-07`](#sec-07) | Offline STT (Vosk, Whisper), local TTS (pyttsx3, Piper), and wake-word |
 | 08 | [8. Installation & Environment Setup](#installation--environment-setup) | [`#sec-08`](#sec-08) | Zero-dependency base install and isolated optional extras |
@@ -60,7 +60,7 @@
 | Review component architecture | [2. Visual Architecture Topology & Decoupled Layers](#visual-architecture-topology) |
 | Follow audio and wake-word execution | [3. Audio Lifecycle & Event Flow](#audio-lifecycle--event-flow) |
 | Review safety invariants & SLA | [4. Safety Model & Governance Invariants Matrix](#safety-model--governance-invariants) |
-| | [5. At a glance](#comparative-matrix-vs-alternatives) |
+| Review key properties | [5. At a glance](#comparative-matrix-vs-alternatives) |
 | Review personas & search terms | [6. Target Personas & High-Intent SEO Queries](#marketing--target-personas) |
 | Install the package and optional extras | [8. Installation & Environment Setup](#installation--environment-setup) |
 | Query engine availability via CLI | [9. Read-Only CLI Operations](#read-only-cli-operations) |
