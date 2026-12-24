@@ -8,15 +8,10 @@
 [![Version](https://img.shields.io/badge/Version-0.2.1-blue.svg)](CHANGELOG.md)
 [![CI Status](https://img.shields.io/badge/CI-Multi--OS%20Actions-success?logo=github-actions&logoColor=white)](.github/workflows/ci.yml)
 [![Code Style: Ruff](https://img.shields.io/badge/Code%20Style-Ruff-000000.svg?logo=ruff&logoColor=white)](https://github.com/astral-sh/ruff)
-[![Tests](https://img.shields.io/badge/Tests-passing-brightgreen?logo=pytest&logoColor=white)](tests/)
 [![Plattform](https://img.shields.io/badge/Plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](pyproject.toml)
-[![Datenschutz: Zero-Egress](https://img.shields.io/badge/Datenschutz-100%25%20Offline%20%7C%20Zero--Egress-success)](#datenschutz-und-hardware-grenzen)
 [![Sicherheit: Local-First](https://img.shields.io/badge/Sicherheit-Local--First%20%7C%20RunAsInvoker-blue)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20Antwort-blue.svg)](SECURITY.md)
-[![Geprüft: 2026-10-30](https://img.shields.io/badge/Gepr%C3%BCft-2026--10--30-blue.svg)](CHANGELOG.md)
 [![Mitwirken: Leitfaden](https://img.shields.io/badge/Mitwirken-Leitfaden-blue.svg)](CONTRIBUTING.md)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Text%20Companion-brightgreen.svg)](THIRD_PARTY_LICENSES.txt)
-[![Level 1 SBOM Audit](https://img.shields.io/badge/SBOM-Level%201%20Auditiert-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
 [![Org](https://img.shields.io/badge/Org-ellmos--ai-8A2BE2)](https://github.com/ellmos-ai)
@@ -36,7 +31,7 @@
 | 02 | [2. Visuelle Architektur-Topologie & Entkoppelte Schichten](#visuelle-architektur-topologie) | [`#sec-02`](#sec-02) | Mermaid-Diagramm & ASCII-Vier-Sichten-Architekturprojektion |
 | 03 | [3. Audio-Lebenszyklus & Ereignisfluss](#audio-lebenszyklus--ereignisfluss) | [`#sec-03`](#sec-03) | Synchrones Chunk-Lesen, Lazy-Engines & aufrufergesteuerte Stop-Events |
 | 04 | [4. Sicherheitsmodell & Governance-Invarianten](#sicherheitsmodell--governance-invarianten) | [`#sec-04`](#sec-04) | Zehn verbindliche Governance- & Laufzeit-Invarianten (INV-LOCAL-01..INV-SLA-10) |
-| 05 | [5. Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix-gegenueber-alternativen) | [`#sec-05`](#sec-05) | 10-Dimensionen-Benchmark gegenüber Cloud-APIs, SpeechRecognition, WhisperX & PyAudio |
+| 05 | [5. Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen) | [`#sec-05`](#sec-05) | 10-Dimensionen-Benchmark gegenüber Cloud-APIs, SpeechRecognition, WhisperX & PyAudio |
 | 06 | [6. Zielgruppen & Suchbegriffe](#marketing--zielgruppen) | [`#sec-06`](#sec-06) | Vier Entwickler-Personas ([PERSONA-01]..[PERSONA-04]) & zweisprachige Suchbegriffe |
 | 07 | [7. Umfang & Unterstützte Audio-Engines](#umfang--unterstuetzte-engines) | [`#sec-07`](#sec-07) | Offline-STT (Vosk, Whisper), lokales TTS (pyttsx3, Piper) und Wake-Word |
 | 08 | [8. Installation & Umgebungseinrichtung](#installation--umgebungseinrichtung) | [`#sec-08`](#sec-08) | Abhängigkeitsfreie Basisinstallation und isolierte optionale Extras |
@@ -64,7 +59,7 @@
 | Komponentenarchitektur einsehen | [2. Visuelle Architektur-Topologie & Entkoppelte Schichten](#visuelle-architektur-topologie) |
 | Audio- und Wake-Word-Ausführung verfolgen | [3. Audio-Lebenszyklus & Ereignisfluss](#audio-lebenszyklus--ereignisfluss) |
 | Sicherheitsinvarianten & SLA prüfen | [4. Sicherheitsmodell & Governance-Invarianten](#sicherheitsmodell--governance-invarianten) |
-| Vergleich gegenüber Alternativen prüfen | [5. Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix-gegenueber-alternativen) |
+| | [5. Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen) |
 | Zielgruppen & Suchbegriffe einsehen | [6. Zielgruppen & Suchbegriffe](#marketing--zielgruppen) |
 | Paket & optionale Extras installieren | [8. Installation & Umgebungseinrichtung](#installation--umgebungseinrichtung) |
 | Engine-Verfügbarkeit per CLI abfragen | [9. Rein lesende CLI-Bedienung](#rein-lesende-cli-bedienung) |
@@ -230,22 +225,20 @@ Die Architektur befolgt strikt 10 fundamentale Invarianten:
 
 ---
 
-## <a id="sec-05"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="5-vergleichsmatrix-gegenueber-alternativen"></a>5. Vergleichsmatrix gegenüber Alternativen
+## <a id="sec-05"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="5-vergleichsmatrix-gegenueber-alternativen"></a>5. Eigenschaften im Überblick
 
-Die folgende Matrix zeigt, wie sich `ellmos-voice-io` im Vergleich zu typischen Sprachintegrationsansätzen entlang von 10 zentralen Architektur- und Betriebsdimensionen (`INV-LOCAL-01` bis `INV-SLA-10`) positioniert:
-
-| Dimension / Eigenschaft | ellmos-voice-io | Cloud-Sprach-APIs (OpenAI / ElevenLabs) | SpeechRecognition (Legacy) | WhisperX / Schwere Frameworks | Ad-hoc PyAudio-Skripte |
-|:---|:---|:---|:---|:---|:---|
-| **Local-First & Zero-Egress** (`INV-LOCAL-01`) | **100% Local-First** (Kein Netzwerkausgang) | ❌ Zwingend Cloud-Streaming | ⚠️ Standardmäßig Google Web-API | Lokale neuronale Modelle | Lokales Skript |
-| **Unprivilegierte Ausführung** (`INV-SEC-02`) | **RunAsInvoker** (Standard-Benutzerbereich) | Benutzerbereich (HTTP) | Benutzerbereich | ⚠️ Oft CUDA-/Root-Treiber nötig | Standard-Benutzerbereich |
-| **Modelldownload-Richtlinie** (`INV-CONSENT-03`) | **Explizite Zustimmung** (Kein stiller Download)| Anbieterseitig gehostet | Anbieterseitig gehostet | ⚠️ Implizite Multi-GB-Downloads | Manuelle Einrichtung |
-| **Hardware-Lebenszyklus** (`INV-MIC-04`) | **Deterministischer Cleanup** in `finally` | Entfällt (Cloud HTTP) | ⚠️ PyAudio-Streams lecken oft | ⚠️ GPU- / VRAM-Belegung | ❌ Anfällig für Hardware-Locks |
-| **Datenhoheit beim Aufrufer** (`INV-DATA-05`) | **Keine interne Persistenz** (Kein Cache/Log) | ❌ Datenaufbewahrung beim Anbieter | Variabel je Engine | Lokaler Festplattencache | Aufrufer-Speicher |
-| **Lazy Engine-Isolation** (`INV-LAZY-06`) | **Null Basis-Abhängigkeiten** (`dependencies = []`)| Cloud-SDKs + HTTP-Bibliotheken | Mittlerer Abhängigkeitsbaum | Schwer (PyTorch, TorchAudio, CUDA)| Rohe C-Bindings |
-| **Rein lesende CLI** (`INV-CLI-07`) | **Status-CLI** via `find_spec` (Kein Mic-Open) | CLI verlangt API-Schlüssel | Keine | Keine | Keine |
-| **Betriebssystem-Parität** (`INV-PORT-08`) | **Windows, Linux, macOS** (Py 3.10-3.13) | Plattformunabhängig (HTTP) | Plattformabhängig variabel | Linux / CUDA bevorzugt | Anfällig für OS-Treiberdrift |
-| **Multi-Agenten-Schutz** (`INV-SYNC-09`) | **Lock- & Konflikthärtung** (`.gitignore`) | Nicht zutreffend | Keine | Keine | Keine |
-| **Sicherheits-SLA** (`INV-SLA-10`) | **48h Reaktions- / 5-Tage-Triage-SLA** | Standard-Supportverträge | Best-Effort der Community | Best-Effort der Community | Keine |
+| Dimension / Eigenschaft | ellmos-voice-io |
+|:---|:---|
+| **Local-First & Zero-Egress** (`INV-LOCAL-01`) | **100% Local-First** (Kein Netzwerkausgang) |
+| **Unprivilegierte Ausführung** (`INV-SEC-02`) | **RunAsInvoker** (Standard-Benutzerbereich) |
+| **Modelldownload-Richtlinie** (`INV-CONSENT-03`) | **Explizite Zustimmung** (Kein stiller Download)|
+| **Hardware-Lebenszyklus** (`INV-MIC-04`) | **Deterministischer Cleanup** in `finally` |
+| **Datenhoheit beim Aufrufer** (`INV-DATA-05`) | **Keine interne Persistenz** (Kein Cache/Log) |
+| **Lazy Engine-Isolation** (`INV-LAZY-06`) | **Null Basis-Abhängigkeiten** (`dependencies = []`)|
+| **Rein lesende CLI** (`INV-CLI-07`) | **Status-CLI** via `find_spec` (Kein Mic-Open) |
+| **Betriebssystem-Parität** (`INV-PORT-08`) | **Windows, Linux, macOS** (Py 3.10-3.13) |
+| **Multi-Agenten-Schutz** (`INV-SYNC-09`) | **Lock- & Konflikthärtung** (`.gitignore`) |
+| **Sicherheits-SLA** (`INV-SLA-10`) | **48h Reaktions- / 5-Tage-Triage-SLA** |
 
 ---
 
@@ -257,13 +250,6 @@ Die folgende Matrix zeigt, wie sich `ellmos-voice-io` im Vergleich zu typischen 
 - **[PERSONA-02] Datenschutzbewusste Desktop-Anwendungsentwickler:** Desktop-Anwendungen mit PySide6, PyQt, Tkinter oder Electron, die 100% offline Sprachsteuerung oder lokale Sprachausgabe erfordern und strenge Datenschutzauflagen (DSGVO, HIPAA) erfüllen.
 - **[PERSONA-03] Edge-, Embedded- & Kiosk-Audio-Ingenieure:** Lokale Wake-Word-Erkennung und Sprachausgabe auf Raspberry Pi, Mini-PCs oder Industrie-Terminals mit deterministischem Hardware-Lebenszyklus und sofortiger Ressourcenfreigabe.
 - **[PERSONA-04] Enterprise-Sicherheits- & Governance-Verantwortliche:** Vollständige Offline-Audio-Isolation, Zero-Egress (`INV-LOCAL-01`), unprivilegierte Ausführung (`INV-SEC-02`) und lückenlose Transparenz über Drittanbieter-Lizenzen und Modellbeschaffung.
-
-### Relevante Suchbegriffe (Deutsch)
-- `ellmos-voice-io lokale Sprachverarbeitung` | `Offline Spracherkennung Python Vosk Whisper` | `Lokale Sprachausgabe Python pyttsx3 Piper`
-- `Zero-Egress Audio Schnittstelle fuer KI-Agenten` | `Lokale Wake-Word Erkennung openWakeWord Python` | `Datenschutzkonforme Sprachsynthese Desktop App`
-- `Offline Voice IO fuer lokale Sprachmodelle` | `Air-Gapped Speech to Text Python Bibliothek` | `Deterministischer Mikrofon Lebenszyklus Python` | `ellmos-ai Sprachverarbeitung Open-Source`
-
-Ausführliche zweisprachige Suchmatrizen und Audit-Protokolle finden Sie in [`MARKETING-LOG.txt`](MARKETING-LOG.txt).
 
 ---
 

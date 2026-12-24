@@ -104,4 +104,4 @@ ellmos-voice-io strictly enforces ten foundational governance and runtime invari
 - INV-SYNC-09: Cloud-Sync & Multi-Agent Defense
   Hardened against file locks and synchronization conflicts across distributed hosts.
 - INV-SLA-10: 48h Security SLA & Coordinated Disclosure
-  Rapid vulnerability response with guaranteed 48h acknowledgment and triage SLA.
+  Rapid vulnerability response with targeted 48h acknowledgment and triage SLA.
