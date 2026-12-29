@@ -33,7 +33,7 @@
 | 03 | [3. Audio Lifecycle & Event Flow](#audio-lifecycle--event-flow) | [`#sec-03`](#sec-03) | Synchronous chunk read, lazy engines & caller stop-event loop |
 | 04 | [4. Safety Model & Governance Invariants Matrix](#safety-model--governance-invariants) | [`#sec-04`](#sec-04) | Ten foundational governance & runtime invariants (INV-LOCAL-01..INV-SLA-10) |
 | 05 | [5. At a glance](#comparative-matrix-vs-alternatives) | [`#sec-05`](#sec-05) | 10 dimensions |
-| 06 | [6. Target Personas & High-Intent SEO Queries](#marketing--target-personas) | [`#sec-06`](#sec-06) | Four developer personas ([PERSONA-01]..[PERSONA-04]) & bilingual discovery queries |
+| 06 | [6. Target Personas](#marketing--target-personas) | [`#sec-06`](#sec-06) | Four developer personas ([PERSONA-01]..[PERSONA-04]) |
 | 07 | [7. Scope & Supported Audio Engines](#scope--supported-engines) | [`#sec-07`](#sec-07) | Offline STT (Vosk, Whisper), local TTS (pyttsx3, Piper), and wake-word |
 | 08 | [8. Installation & Environment Setup](#installation--environment-setup) | [`#sec-08`](#sec-08) | Zero-dependency base install and isolated optional extras |
 | 09 | [9. Read-Only CLI Operations](#read-only-cli-operations) | [`#sec-09`](#sec-09) | `ellmos-voice-io status` structured inspection without opening hardware |
@@ -43,7 +43,7 @@
 | 13 | [13. Ecosystem & Sibling Multi-Agent Tools](#ecosystem--sibling-tools) | [`#sec-13`](#sec-13) | Cross-linking matrix across ellmos-ai infrastructure and open-bricks umbrella |
 | 14 | [14. Development Status, Roadmap & Release Gates](#development-status--roadmap) | [`#sec-14`](#sec-14) | Milestones, test coverage, and release governance boundary |
 | 15 | [15. Provenance, History & AI-Act Boundary](#provenance--history-boundary) | [`#sec-15`](#sec-15) | Provenance, user-neutral independence, and responsible AI-Act notes |
-| 16 | [16. Security Policy, Contacts & Vulnerability SLA](#security-policy) | [`#sec-16`](#sec-16) | 48h response target, 5-day triage target, and detail-free contact fallback |
+| 16 | [16. Security Policy, Contacts & Response Targets](#security-policy) | [`#sec-16`](#sec-16) | 48h response target, 5-day triage target, and detail-free contact fallback |
 | 17 | [17. Testing, Verification & Quality Gates](#testing-verification--quality-gates) | [`#sec-17`](#sec-17) | Pytest, contract tests, bytecode compilation, and ruff verification |
 | 18 | [18. Statutory Notice, Liability Limitation & License (§ 521 BGB)](#license) | [`#sec-18`](#sec-18) | § 521 BGB liability waiver, MIT copyright attribution, and German edition |
 
@@ -59,9 +59,9 @@
 |---|---|
 | Review component architecture | [2. Visual Architecture Topology & Decoupled Layers](#visual-architecture-topology) |
 | Follow audio and wake-word execution | [3. Audio Lifecycle & Event Flow](#audio-lifecycle--event-flow) |
-| Review safety invariants & SLA | [4. Safety Model & Governance Invariants Matrix](#safety-model--governance-invariants) |
+| Review safety invariants & targets | [4. Safety Model & Governance Invariants Matrix](#safety-model--governance-invariants) |
 | Review key properties | [5. At a glance](#comparative-matrix-vs-alternatives) |
-| Review personas & search terms | [6. Target Personas & High-Intent SEO Queries](#marketing--target-personas) |
+| Review personas | [6. Target Personas](#marketing--target-personas) |
 | Install the package and optional extras | [8. Installation & Environment Setup](#installation--environment-setup) |
 | Query engine availability via CLI | [9. Read-Only CLI Operations](#read-only-cli-operations) |
 | Use Python STT, TTS, or wake-word APIs | [10. Python API Integration & Quickstart](#python-api) |
@@ -153,7 +153,7 @@ flowchart TD
 |  • INV-CONSENT-03 (Explicit Model Consent)           • INV-MIC-04 (Deterministic Stream Cleanup) |
 |  • INV-DATA-05 (Caller Audio Retention)             • INV-LAZY-06 (Copyleft/GPL Extra Isolation)|
 |  • INV-CLI-07 (Read-Only Status Introspection)       • INV-PORT-08 (Windows / Linux / macOS)     |
-|  • INV-SYNC-09 (Multi-Host Lock Defense)             • INV-SLA-10 (48h Security Response SLA)    |
+|  • INV-SYNC-09 (Multi-Host Lock Defense)             • INV-SLA-10 (48h Security Response Target) |
 +--------------------------------------------------------------------------------------------------+
 ```
 
@@ -222,7 +222,7 @@ The architecture strictly adheres to 10 foundational invariants:
 | 7 | **INV-CLI-07: Read-Only Inspection CLI** | `ellmos-voice-io status` outputs structured availability JSON without opening hardware or downloading files. | Pure environment introspection with `importlib.util.find_spec` and zero hardware side effects. |
 | 8 | **INV-PORT-08: Cross-Platform Operating Parity** | Consistent runtime behavior across Windows, Linux, and macOS environments. | Multi-OS GitHub Actions CI matrix with Python 3.10, 3.11, 3.12, and 3.13 validation. |
 | 9 | **INV-SYNC-09: Cloud-Sync & Multi-Agent Defense** | Hardened against file locks and synchronization conflicts across distributed hosts. | `.gitignore` filters `LOCK.*`, `*.lock`, `*.sync-conflict-*`, `*.conflict`, and temporary files. |
-| 10 | **INV-SLA-10: 48h Security SLA & Coordinated Disclosure** | Rapid vulnerability response with best-effort acknowledgment and triage targets. | Documented in `SECURITY.md` with 48h response and 5-day triage targets and a detail-free contact fallback. |
+| 10 | **INV-SLA-10: 48h Security Target & Coordinated Disclosure** | Rapid vulnerability response with best-effort acknowledgment and triage targets. | Documented in `SECURITY.md` with 48h response and 5-day triage targets and a detail-free contact fallback. |
 
 ---
 
@@ -239,11 +239,12 @@ The architecture strictly adheres to 10 foundational invariants:
 | **Read-Only CLI** (`INV-CLI-07`) | **Status CLI** via `find_spec` (No mic open) |
 | **Operating Parity** (`INV-PORT-08`) | **Windows, Linux, macOS** (Py 3.10-3.13) |
 | **Multi-Agent Defense** (`INV-SYNC-09`) | **Lock & Conflict Hardened** (`.gitignore`) |
-| **Security Response SLA** (`INV-SLA-10`) | **48h Response / 5-Day Triage SLA** |
+| **Security Response Target** (`INV-SLA-10`) | **Target: 48h Response / 5-Day Triage** |
 
 ---
 
-## <a id="sec-06"></a><a id="marketing--target-personas"></a><a id="target-personas--high-intent-seo-queries"></a><a id="10-target-personas--discoverability"></a>6. Target Personas & High-Intent SEO Queries
+<a id="6-target-personas--high-intent-seo-queries"></a>
+## <a id="sec-06"></a><a id="marketing--target-personas"></a><a id="target-personas--high-intent-seo-queries"></a><a id="10-target-personas--discoverability"></a>6. Target Personas
 
 `ellmos-voice-io` is purpose-built for four primary developer, operator, and security personas:
 
@@ -459,7 +460,8 @@ documented in [`docs/ai-act-note.md`](docs/ai-act-note.md).
 
 ---
 
-## <a id="sec-16"></a><a id="security-policy"></a><a id="15-security--vulnerability-reporting"></a>16. Security Policy, Contacts & Vulnerability SLA
+<a id="16-security-policy-contacts--vulnerability-sla"></a>
+## <a id="sec-16"></a><a id="security-policy"></a><a id="15-security--vulnerability-reporting"></a>16. Security Policy, Contacts & Response Targets
 
 Security and privacy invariants are strictly maintained:
 - **48-Hour Response target:** Initial acknowledgment of reported vulnerabilities within 48 hours (best effort, not a contractual guarantee).
