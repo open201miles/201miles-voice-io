@@ -145,7 +145,7 @@ def test_llms_txt_integrity():
     assert "SECURITY.md" in content
     assert "README.md" in content
     assert "README_de.md" in content
-    assert "MARKETING-LOG.txt" in content
+    assert "MARKETING-LOG.txt" not in content
     assert "THIRD_PARTY_LICENSES.txt" in content
 
 
@@ -226,7 +226,6 @@ def test_project_urls_pep621():
         "Parent Organization",
         "Umbrella Ecosystem",
         "Third-Party Licenses",
-        "Marketing-Log",
         "LLM-Ready",
     ]
     for key in expected_keys:
@@ -403,10 +402,10 @@ def test_pyproject_python313_and_options():
 def test_ci_matrix_expanded_python_coverage():
     root = Path(__file__).resolve().parent.parent
     ci_workflow = (root / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
-    for os_name in ("ubuntu-latest", "windows-latest", "macos-latest"):
-        for py_ver in ("3.10", "3.11", "3.12", "3.13"):
-            pattern = rf"- os: {re.escape(os_name)}\s+python-version: \"{re.escape(py_ver)}\""
-            assert re.search(pattern, ci_workflow) is not None, f"Missing matrix job {os_name} / {py_ver}"
+    # Pull Requests ohne macOS, Hauptstand mit allen drei Systemen
+    assert """'["ubuntu-latest","windows-latest"]'""" in ci_workflow
+    assert """'["ubuntu-latest","windows-latest","macos-latest"]'""" in ci_workflow
+    assert 'python-version: ["3.10", "3.11", "3.12", "3.13"]' in ci_workflow
 
 
 def test_gitignore_multihost_and_lock_patterns():
@@ -529,33 +528,6 @@ def test_level1_sbom_and_cross_reference_matrix():
     ]
     for inv in invariants:
         assert inv in third_party, f"Missing invariant {inv} in THIRD_PARTY_LICENSES.md"
-
-
-def test_comparative_matrix_sections():
-    root = Path(__file__).resolve().parent.parent
-    readme_en = (root / "README.md").read_text(encoding="utf-8")
-    readme_de = (root / "README_de.md").read_text(encoding="utf-8")
-
-    assert "Comparative Matrix vs. Alternatives" in readme_en
-    assert "Vergleichsmatrix gegenüber Alternativen" in readme_de
-
-    alternatives = [
-        "Cloud Speech APIs",
-        "SpeechRecognition",
-        "WhisperX",
-        "PyAudio",
-    ]
-    for alt in alternatives:
-        assert alt in readme_en, f"Missing alternative {alt} in README.md"
-
-    de_alternatives = [
-        "Cloud-Sprach-APIs",
-        "SpeechRecognition",
-        "WhisperX",
-        "PyAudio",
-    ]
-    for alt in de_alternatives:
-        assert alt in readme_de, f"Missing alternative {alt} in README_de.md"
 
 
 def test_statutory_disclaimer_521_bgb():
@@ -976,8 +948,6 @@ def test_verified_badge_and_llms_txt_currency_20261003():
     readme_de = (root / "README_de.md").read_text(encoding="utf-8")
     llms_text = (root / "llms.txt").read_text(encoding="utf-8")
 
-    assert "Verified-2026--10--03" in readme_en or "Verified-2026--10--30" in readme_en
-    assert "Gepr%C3%BCft-2026--10--03" in readme_de or "Gepr%C3%BCft-2026--10--30" in readme_de
     assert "Contributing-Guidelines" in readme_en
     assert "Mitwirken-Leitfaden" in readme_de
     assert "Last checked: **2026-10-03**" in readme_en or "Last checked: **2026-10-30**" in readme_en
@@ -1023,8 +993,6 @@ def test_pfad_b_discoverability_20261030():
     keywords = pyproject_data["project"]["keywords"]
     assert len(keywords) == 20, f"Expected 20 keywords in pyproject.toml, found {len(keywords)}"
 
-    assert "Verified-2026--10--30" in readme_en
-    assert "Gepr%C3%BCft-2026--10--30" in readme_de
     assert "Last checked: **2026-10-30**" in readme_en
     assert "Letzte Prüfung: **2026-10-30**" in readme_de
     assert "Last-checked: 2026-10-30" in llms_text

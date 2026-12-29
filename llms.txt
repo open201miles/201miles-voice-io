@@ -38,7 +38,7 @@ dependencies, background service, storage, telemetry, or implicit network use.
 - INV-CLI-07: Read-Only Inspection CLI (status)
 - INV-PORT-08: Cross-Platform Operating Parity (Windows, Linux, macOS)
 - INV-SYNC-09: Cloud-Sync & Multi-Agent Defense
-- INV-SLA-10: 48h Security SLA & Coordinated Disclosure
+- INV-SLA-10: 48h Security Target & Coordinated Disclosure
 
 ## Capability matrix
 
@@ -56,10 +56,9 @@ dependencies, background service, storage, telemetry, or implicit network use.
 - `README_de.md` — German overview with the same technical contract and 18-point quick nav.
 - `CONTRIBUTING.md` — bilingual development workflow, quality gates, and governance invariants.
 - `NOTICE` — formal root attribution and copyright notice.
-- `SECURITY.md` — bilingual vulnerability and privacy boundaries (48h response SLA).
+- `SECURITY.md` — bilingual vulnerability and privacy boundaries (48h response target).
 - `ROADMAP.md` — verified gates and remaining external decisions.
 - `RELEASE_GATE.md` — private/public/PyPI release boundary and evidence.
-- `MARKETING-LOG.txt` — discoverability, dual Mermaid diagrams, and 10 invariants log.
 - `THIRD_PARTY_LICENSES.md` — Level 1 SBOM, direct optional dependency, and model-license notes.
 - `THIRD_PARTY_LICENSES.txt` — Level 1 SBOM plain-text companion with runtime inventory and 10 invariants.
 - `docs/ai-act-note.md` — technical deployment and transparency boundary.
