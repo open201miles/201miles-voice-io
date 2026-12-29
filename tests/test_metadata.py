@@ -145,7 +145,7 @@ def test_llms_txt_integrity():
     assert "SECURITY.md" in content
     assert "README.md" in content
     assert "README_de.md" in content
-    assert "MARKETING-LOG.txt" in content
+    assert "MARKETING-LOG.txt" not in content
     assert "THIRD_PARTY_LICENSES.txt" in content
 
 
@@ -226,7 +226,6 @@ def test_project_urls_pep621():
         "Parent Organization",
         "Umbrella Ecosystem",
         "Third-Party Licenses",
-        "Marketing-Log",
         "LLM-Ready",
     ]
     for key in expected_keys:
@@ -403,10 +402,10 @@ def test_pyproject_python313_and_options():
 def test_ci_matrix_expanded_python_coverage():
     root = Path(__file__).resolve().parent.parent
     ci_workflow = (root / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
-    for os_name in ("ubuntu-latest", "windows-latest", "macos-latest"):
-        for py_ver in ("3.10", "3.11", "3.12", "3.13"):
-            pattern = rf"- os: {re.escape(os_name)}\s+python-version: \"{re.escape(py_ver)}\""
-            assert re.search(pattern, ci_workflow) is not None, f"Missing matrix job {os_name} / {py_ver}"
+    # Pull Requests ohne macOS, Hauptstand mit allen drei Systemen
+    assert """'["ubuntu-latest","windows-latest"]'""" in ci_workflow
+    assert """'["ubuntu-latest","windows-latest","macos-latest"]'""" in ci_workflow
+    assert 'python-version: ["3.10", "3.11", "3.12", "3.13"]' in ci_workflow
 
 
 def test_gitignore_multihost_and_lock_patterns():
